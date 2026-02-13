@@ -45,6 +45,10 @@ h1 {
     margin-bottom: 50px;
 }
 
+.ps-text{
+    font-size: medium;
+}
+
 #letter-container{
     display: none;
     position: fixed;
@@ -152,3 +156,5 @@ p {
     border-radius: 12px;
     animation: pulse 1.5s infinite;    
 }
+
+

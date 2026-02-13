@@ -55,4 +55,13 @@ yesBtn.addEventListener("click", () =>{
     buttons.style.display = "none";
 
     finalText.style.display = "block";
+
+    confetti({
+    particleCount: 300,
+    spread: 120,
+    origin: { y: 0.6 },
+    colors: ['#ff4d6d', '#ff8fa3', '#c9184a', '#ffffff']
+
+    
+});
 });
