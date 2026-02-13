@@ -1,0 +1,154 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("Images/download.jpeg");
+    font-family: "Poppins", sans-serif;
+    
+    
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3rem;
+  color: #000000;
+}
+
+/* Envelope Screen */
+#envelope-container {
+    text-align: center;
+    
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+#envelope{
+    width: 500px;
+    animation: pulse 1s infinite;
+    cursor: pointer;
+    
+}   
+
+.envelope-text {
+    margin-bottom: 50px;
+}
+
+#letter-container{
+    display: none;
+    position: fixed;
+    inset: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.letter-window{
+    width: 90vw;
+    max-width: 500px;
+    aspect-ratio: 3/2;
+    padding: 20px 20px 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url(Images/empty3.jpeg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 12px;
+    gap: 10px;
+    padding-top: 180px;
+    
+    
+
+    transform: scale(1.2);
+    opacity: 0;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.letter-window.open {
+    transform: scale(1);
+    opacity: 1;
+}
+
+h1 {
+    font-size: 30px;
+    margin: 0;
+}
+
+p {
+    font-size: 40px;
+}
+
+/* Bear Image */
+
+.bear {
+    width: 250px;
+    margin: 10px 0;
+    transition: width 0.4s ease;
+}
+
+.letter-window.final .bear {
+    width: 180px;
+}
+
+/* buttons */
+
+.buttons {
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;
+  gap: 20px;                 /* space between buttons */
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 15px 30px;
+  font-size: 22px;
+  border-radius: 10px;
+  border: 1px black solid;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+/* YES button style */
+.yes-btn {
+  background-color: #ff8ba0;
+  color: white;
+  z-index: 2;
+  
+}
+
+/* NO button style */
+.no-btn {
+  background-color: #ccc;
+  color: black;
+  z-index: 1;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.final-text{
+    font-size: 22px;
+    line-height: 1.4;
+    text-align: center;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(255, 154, 170);
+    border-radius: 12px;
+    animation: pulse 1.5s infinite;    
+}
